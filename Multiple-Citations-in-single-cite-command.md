@@ -1,5 +1,4 @@
 
-
 latex file:
 ```
 \documentclass{IEEEtran}
@@ -29,7 +28,6 @@ title = {Reference test2}
 @MISC{test3,
 title = {Reference test3}
 }
-
 @MISC{test4,
 title = {Reference test4}
 }
