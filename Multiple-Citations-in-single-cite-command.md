@@ -1,4 +1,5 @@
-###Latex file:
+
+### Latex file:
 ```
 \documentclass{IEEEtran}
 \usepackage[noadjust]{cite}
@@ -16,7 +17,7 @@
 \end{document}
 ```
 
-###References:
+### References:
 ```
 @MISC{test1,
 title = {Reference test1}
