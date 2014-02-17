@@ -1,5 +1,7 @@
+
+
 latex file:
-`
+```
 \documentclass{IEEEtran}
 \usepackage[noadjust]{cite}
 \usepackage{filecontents}
@@ -14,10 +16,10 @@ latex file:
  \bibliographystyle{IEEEtran}
  \bibliography{test}
 \end{document}
-`
+```
 
 References:
-`
+```
 @MISC{test1,
 title = {Reference test1}
 }
@@ -31,4 +33,7 @@ title = {Reference test3}
 @MISC{test4,
 title = {Reference test4}
 }
-`
+```
+
+
+From: http://tex.stackexchange.com/questions/98595/multiple-references-in-latex
